@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA384D" />
+      <stop offset="100%" stop-color="#C2182B" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background with border radius for maskable icons -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Overlapping Cards Illustration -->
+  <g filter="url(#shadow)">
+    <!-- Back card (Yellowish card) -->
+    <rect x="130" y="110" width="230" height="300" rx="20" fill="#FFD700" transform="rotate(-8 245 260)" opacity="0.9" />
+    
+    <!-- Front card (White Card with 'V' & 'C') -->
+    <rect x="150" y="120" width="230" height="300" rx="20" fill="#FFFFFF" transform="rotate(4 265 270)">
+      <!-- Card inner design -->
+    </rect>
+    
+    <!-- VietCards branding on front card -->
+    <text x="245" y="295" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="160" fill="#EA384D" text-anchor="middle" transform="rotate(4 265 270)">V</text>
+    <text x="315" y="340" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="70" fill="#FFD700" text-anchor="middle" transform="rotate(4 265 270)">★</text>
+  </g>
+</svg>
